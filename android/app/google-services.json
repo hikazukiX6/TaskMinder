@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "852996230102",
+    "project_id": "taskreminderapp-cf4ea",
+    "storage_bucket": "taskreminderapp-cf4ea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:852996230102:android:fad6c417e4de13a4c5b277",
+        "android_client_info": {
+          "package_name": "com.example.task_reminder_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwES7DfjRvUsxoIUaFISae4xOPhWJTAiI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
